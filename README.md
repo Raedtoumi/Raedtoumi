@@ -12,6 +12,8 @@ I'm a **GRC Engineer and former CISO** (Tunisian Armed Forces, 7 years) now focu
 
 My background spans military cybersecurity operations, ISO 27001 implementation, risk management, and cloud-native GRC engineering. Currently pursuing an **M2 in Cybersecurity & Industry 4.0** at Faculté des Sciences de Sfax.
 
+🌍 **President — Tunis Chapter, GRC Engineering Club** — building the GRC engineering community in Tunisia.
+
 ---
 
 ## 🏆 Certifications
