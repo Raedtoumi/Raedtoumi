@@ -36,10 +36,15 @@ My background spans military cybersecurity operations, ISO 27001 implementation,
 | Certification | Issuer | Year |
 |---|---|---|
 | ISO/IEC 27001:2022 Lead Auditor | Mastermind | 2025 |
-| Play It Safe: Manage Security Risks | Coursera (Google) | 2023 |
-| Automate Cybersecurity Tasks with Python | Coursera (Google) | 2023 |
 | OPSWAT Endpoint Compliance Associate | OPSWAT Academy | 2022 |
 | OPSWAT Network Security Associate | OPSWAT Academy | 2022 |
+
+**Cybersecurity Foundations**
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Play It Safe: Manage Security Risks | Coursera | 2023 |
+| Automate Cybersecurity Tasks with Python | Coursera | 2023 |
 
 **Offensive Security**
 
