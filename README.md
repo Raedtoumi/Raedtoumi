@@ -18,6 +18,12 @@ My background spans military cybersecurity operations, ISO 27001 implementation,
 
 ## 🏆 Certifications
 
+<p align="center">
+  <img src="https://grcengclub.com/img/badges/cge-p.png" alt="CGE-P Badge" width="160"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://grcengclub.com/img/badges/cge-foundations.png" alt="CGE-F Badge" width="160"/>
+</p>
+
 **GRC Engineering**
 
 | Certification | Issuer | Year |
