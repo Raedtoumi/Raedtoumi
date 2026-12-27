@@ -16,10 +16,43 @@ My background spans military cybersecurity operations, ISO 27001 implementation,
 
 ## 🏆 Certifications
 
-| Certification | Issuer | Level |
+**GRC Engineering**
+
+| Certification | Issuer | Year |
 |---|---|---|
-| **CGE-P** — Certified GRC Engineer Practitioner | GRC Engineering Club | Practitioner |
-| **CGE-F** — Certified GRC Engineer Foundations | GRC Engineering Club | Foundations |
+| **CGE-P** — Certified GRC Engineer Practitioner | GRC Engineering Club | 2026 |
+| **CGE-F** — Certified GRC Engineer Foundations | GRC Engineering Club | 2026 |
+
+**Security Management & Compliance**
+
+| Certification | Issuer | Year |
+|---|---|---|
+| ISO/IEC 27001:2022 Lead Auditor | Mastermind | 2025 |
+| Play It Safe: Manage Security Risks | Coursera (Google) | 2023 |
+| Automate Cybersecurity Tasks with Python | Coursera (Google) | 2023 |
+| OPSWAT Endpoint Compliance Associate | OPSWAT Academy | 2022 |
+| OPSWAT Network Security Associate | OPSWAT Academy | 2022 |
+
+**Offensive Security**
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Practical Ethical Hacking | TCM Security | 2025 |
+| Offensive Penetration Testing | Cybrary | 2023 |
+| Ransomware Uncovered — Specialist | ICTTF / United for Digital Resilience | 2023 |
+| Executive Vulnerability Management | Cybrary | 2023 |
+
+**Blue Team / SOC & Threat Hunting**
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Level 1 — Cyber Threat Hunting | Active Countermeasures | 2023 |
+| CyberTalents Blue Team Scholarship | TrendAI | 2023 |
+| Certified Cyber Security Analyst (C3SA) | CyberWarFare Labs | 2023 |
+| Identifying Web Attacks Through Logs | Cybrary | 2023 |
+| Dynamic Analyst | LetsDefend | 2023 |
+| Malware Analyzer | LetsDefend | 2023 |
+| Header Analyst | LetsDefend | 2023 |
 
 ---
 
